@@ -1,0 +1,65 @@
+:root {
+  --vvqt-bg: #f6f2ee;
+  --vvqt-surface: #fffdfa;
+  --vvqt-text: #181513;
+  --vvqt-muted: #6b625d;
+  --vvqt-accent: #8f1d21;
+  --vvqt-accent-hover: #74171a;
+  --vvqt-border: #e6ddd6;
+  --vvqt-radius: 14px;
+}
+
+body,
+.layout-main-section,
+.page-container,
+.desk-container {
+  background: var(--vvqt-bg) !important;
+  color: var(--vvqt-text) !important;
+}
+
+.navbar,
+.standard-sidebar,
+.layout-side-section,
+.search-bar,
+.widget-group-head {
+  background: var(--vvqt-surface) !important;
+  border-color: var(--vvqt-border) !important;
+}
+
+.widget,
+.number-card,
+.dashboard-chart,
+.card,
+.modal-content,
+.form-section,
+.list-row-container,
+.standard-form-layout,
+.layout-main {
+  border-radius: var(--vvqt-radius) !important;
+  border-color: var(--vvqt-border) !important;
+  box-shadow: 0 10px 30px rgba(25, 20, 18, 0.06) !important;
+}
+
+.btn-primary {
+  background: var(--vvqt-accent) !important;
+  border-color: var(--vvqt-accent) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--vvqt-accent-hover) !important;
+  border-color: var(--vvqt-accent-hover) !important;
+}
+
+.page-head,
+.page-title,
+.widget-title,
+.sidebar-item-label,
+.standard-sidebar-label,
+h1, h2, h3, h4, h5 {
+  color: var(--vvqt-text) !important;
+}
+
+a {
+  color: var(--vvqt-accent) !important;
+}

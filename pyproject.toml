@@ -1,0 +1,10 @@
+[project]
+name = "vvqt_theme"
+version = "0.0.1"
+description = "VVQT branding theme for ERPNext v15"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

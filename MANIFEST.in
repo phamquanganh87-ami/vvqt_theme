@@ -1,0 +1,1 @@
+recursive-include vvqt_theme *.css *.js *.json *.html *.svg *.png *.jpg *.jpeg *.webp *.ico
